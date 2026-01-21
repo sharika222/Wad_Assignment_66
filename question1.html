@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Popup Example</title>
+  <script>
+    function displayDate() {
+      document.getElementById("dateBox").value = new Date().toLocaleDateString();
+    }
+
+    function calculateFactorial() {
+      let n = prompt("Enter a number:");
+      n = parseInt(n);
+
+      if (isNaN(n) || n < 0) {
+        alert("Please enter a valid non-negative number");
+        return;
+      }
+
+      let fact = 1;
+      for (let i = 1; i <= n; i++) {
+        fact *= i;
+      }
+
+      alert("Factorial of " + n + " is: " + fact);
+    }
+  </script>
+</head>
+<body>
+
+  <button onclick="displayDate()">Display Date</button>
+  <input type="text" id="dateBox">
+  <button onclick="calculateFactorial()">Calculate Factorial</button>
+
+</body>
+</html>
